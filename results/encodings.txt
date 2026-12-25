@@ -1,0 +1,4 @@
+programs: 30240
+give back their own members: 30240
+can be read by the first one: 1
+swapping sqrt(2) and -sqrt(2) kept 50625 sums and 50625 products

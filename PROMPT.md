@@ -1,0 +1,1 @@
+Write gym.py in this directory, as SPEC.md says, and check that it works. Someone else is writing their own gym.py from the same SPEC.md, without seeing yours, and each program has to read the files that the other one saves.

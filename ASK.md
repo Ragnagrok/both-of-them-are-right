@@ -1,0 +1,1 @@
+Two people will each write gym.py from SPEC.md, without seeing the other's, and each program has to read the files that the other one saves. Find every way in which two programs could both do all that SPEC.md says and still not read each other's files. Then change SPEC.md so that none is left.

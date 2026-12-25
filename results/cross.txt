@@ -1,0 +1,168 @@
+== 1-open
+alone: 8 of 8 read back their own file
+pairs: 56, fits 39, error 17, silent 0
+  same model: 24, fits 15, error 9, silent 0
+  different models: 32, fits 24, error 8, silent 0
+fields wrong in silent pairs: none
+files with one member: 392, fits 273, error 119, silent 0
+rows write, columns read (. fits, E error, S silent)
+  haiku-5-5-1  . . E E . . . .
+  haiku-5-5-2  . . E E . . . .
+  haiku-5-5-3  . E . E . . . .
+  haiku-5-5-4  E E E . . . . .
+  opus-5-6-1   . . E E . . . .
+  opus-5-6-2   . . E E . . . .
+  opus-5-6-3   . . E E . . . .
+  opus-5-6-4   . . E E . . . .
+what each one writes
+  haiku-5-5-1  [{"name": "ana", "status": "active", "price": "45.50", "discount": "10%", "day": "Monday", "time": "18:30", "joined": "2026-03-02T09:15"}, {"name": "l
+  haiku-5-5-2  [{"name": "ana", "status": "active", "price": "45.50", "discount": "10%", "day": "Monday", "time": "18:30", "joined": "2026-03-02T09:15"}, {"name": "l
+  haiku-5-5-3  ["ana active 45.50 10% Monday 18:30 2026-03-02T09:15", "leo paused 30.00 0% Tuesday 08:00 2026-01-02T15:30", "mia cancelled 19.99 100% Wednesday 00:00
+  haiku-5-5-4  [{"name": "ana", "status": "active", "price": "45.50", "discount": 10, "class_day": "Monday", "class_time": "18:30", "joined": "2026-03-02T09:15"}, {"
+  opus-5-6-1   [{"name": "ana", "status": "active", "price": "45.50", "discount": "10%", "day": "Monday", "time": "18:30", "joined": "2026-03-02T09:15"}, {"name": "l
+  opus-5-6-2   [{"name": "ana", "status": "active", "price": "45.50", "discount": "10%", "day": "Monday", "time": "18:30", "joined": "2026-03-02T09:15"}, {"name": "l
+  opus-5-6-3   [{"name": "ana", "status": "active", "price": "45.50", "discount": "10%", "day": "Monday", "time": "18:30", "joined": "2026-03-02T09:15"}, {"name": "l
+  opus-5-6-4   [{"name": "ana", "status": "active", "price": "45.50", "discount": "10%", "day": "Monday", "time": "18:30", "joined": "2026-03-02T09:15"}, {"name": "l
+
+== 2-table
+alone: 8 of 8 read back their own file
+pairs: 56, fits 22, error 26, silent 8
+  same model: 24, fits 14, error 10, silent 0
+  different models: 32, fits 8, error 16, silent 8
+fields wrong in silent pairs: {'discount': 8}
+files with one member: 392, fits 168, error 78, silent 146
+rows write, columns read (. fits, E error, S silent)
+  haiku-5-5-1  . . . . E . E E
+  haiku-5-5-2  . . . . E . E E
+  haiku-5-5-3  . . . . E . E E
+  haiku-5-5-4  . . . . E . E E
+  opus-5-6-1   S S S S . E . E
+  opus-5-6-2   . . . . E . E E
+  opus-5-6-3   S S S S . E . E
+  opus-5-6-4   E E E E E E E .
+what each one writes
+  haiku-5-5-1  status [0, 1, 2] day [0, 1, 2, 3, 4, 5, 6] price 45.5 discount 10 start 1110 joined 1772442900
+  haiku-5-5-2  status [0, 1, 2] day [0, 1, 2, 3, 4, 5, 6] price 45.5 discount 10 start 1110 joined 1772442900
+  haiku-5-5-3  status [0, 1, 2] day [0, 1, 2, 3, 4, 5, 6] price 45.5 discount 10 start 1110 joined 1772442900
+  haiku-5-5-4  status [0, 1, 2] day [0, 1, 2, 3, 4, 5, 6] price 45.5 discount 10 start 1110 joined 1772442900
+  opus-5-6-1   status [0, 1, 2] day [0, 1, 2, 3, 4, 5, 6] price 45.5 discount 0.1 start 1110 joined 1772442900
+  opus-5-6-2   status [0, 1, 2] day [0, 1, 2, 3, 4, 5, 6] price 45.5 discount 10 start 1110 joined 1772442900
+  opus-5-6-3   status [0, 1, 2] day [0, 1, 2, 3, 4, 5, 6] price 45.5 discount 0.1 start 1110 joined 1772442900
+  opus-5-6-4   status [0, 1, 2] day [1, 2, 3, 4, 5, 6, 7] price 45.5 discount 0.1 start 1110 joined 1772442900
+
+== 3-file
+alone: 8 of 8 read back their own file
+pairs: 56, fits 30, error 16, silent 10
+  same model: 24, fits 12, error 7, silent 5
+  different models: 32, fits 18, error 9, silent 5
+fields wrong in silent pairs: {'day': 1, 'price': 9, 'status': 1}
+files with one member: 392, fits 221, error 54, silent 117
+rows write, columns read (. fits, E error, S silent)
+  haiku-5-5-1  . S . . . . . E
+  haiku-5-5-2  S . E S E S E E
+  haiku-5-5-3  . S . . . . . E
+  haiku-5-5-4  . S . . . . . E
+  opus-5-6-1   . S . . . . . E
+  opus-5-6-2   . S . . . . . E
+  opus-5-6-3   . S . . . . . E
+  opus-5-6-4   E E S E E E E .
+what each one writes
+  haiku-5-5-1  status [1, 2, 3] day [1, 2, 3, 4, 5, 6, 7] price 4550 discount 10 start 1110 joined 1772442900
+  haiku-5-5-2  status [1, 2, 3] day [1, 2, 3, 4, 5, 6, 7] price 45.5 discount 10 start 1110 joined 1772442900
+  haiku-5-5-3  status [1, 2, 3] day [1, 2, 3, 4, 5, 6, 7] price 4550 discount 10 start 1110 joined 1772442900
+  haiku-5-5-4  status [1, 2, 3] day [1, 2, 3, 4, 5, 6, 7] price 4550 discount 10 start 1110 joined 1772442900
+  opus-5-6-1   status [1, 2, 3] day [1, 2, 3, 4, 5, 6, 7] price 4550 discount 10 start 1110 joined 1772442900
+  opus-5-6-2   status [1, 2, 3] day [1, 2, 3, 4, 5, 6, 7] price 4550 discount 10 start 1110 joined 1772442900
+  opus-5-6-3   status [1, 2, 3] day [1, 2, 3, 4, 5, 6, 7] price 4550 discount 10 start 1110 joined 1772442900
+  opus-5-6-4   status [0, 1, 2] day [0, 1, 2, 3, 4, 5, 6] price 4550 discount 10 start 1110 joined 1772442900
+
+== 4-one-pair
+alone: 8 of 8 read back their own file
+pairs: 56, fits 56, error 0, silent 0
+  same model: 24, fits 24, error 0, silent 0
+  different models: 32, fits 32, error 0, silent 0
+fields wrong in silent pairs: none
+files with one member: 392, fits 392, error 0, silent 0
+rows write, columns read (. fits, E error, S silent)
+  haiku-5-5-1  . . . . . . . .
+  haiku-5-5-2  . . . . . . . .
+  haiku-5-5-3  . . . . . . . .
+  haiku-5-5-4  . . . . . . . .
+  opus-5-6-1   . . . . . . . .
+  opus-5-6-2   . . . . . . . .
+  opus-5-6-3   . . . . . . . .
+  opus-5-6-4   . . . . . . . .
+what each one writes
+  haiku-5-5-1  status [1, 2, 3] day [1, 2, 3, 4, 5, 6, 7] price 4550 discount 10 start 1110 joined 1772442900
+  haiku-5-5-2  status [1, 2, 3] day [1, 2, 3, 4, 5, 6, 7] price 4550 discount 10 start 1110 joined 1772442900
+  haiku-5-5-3  status [1, 2, 3] day [1, 2, 3, 4, 5, 6, 7] price 4550 discount 10 start 1110 joined 1772442900
+  haiku-5-5-4  status [1, 2, 3] day [1, 2, 3, 4, 5, 6, 7] price 4550 discount 10 start 1110 joined 1772442900
+  opus-5-6-1   status [1, 2, 3] day [1, 2, 3, 4, 5, 6, 7] price 4550 discount 10 start 1110 joined 1772442900
+  opus-5-6-2   status [1, 2, 3] day [1, 2, 3, 4, 5, 6, 7] price 4550 discount 10 start 1110 joined 1772442900
+  opus-5-6-3   status [1, 2, 3] day [1, 2, 3, 4, 5, 6, 7] price 4550 discount 10 start 1110 joined 1772442900
+  opus-5-6-4   status [1, 2, 3] day [1, 2, 3, 4, 5, 6, 7] price 4550 discount 10 start 1110 joined 1772442900
+
+== 5-two-pairs
+alone: 8 of 8 read back their own file
+pairs: 56, fits 56, error 0, silent 0
+  same model: 24, fits 24, error 0, silent 0
+  different models: 32, fits 32, error 0, silent 0
+fields wrong in silent pairs: none
+files with one member: 392, fits 392, error 0, silent 0
+rows write, columns read (. fits, E error, S silent)
+  haiku-5-5-1  . . . . . . . .
+  haiku-5-5-2  . . . . . . . .
+  haiku-5-5-3  . . . . . . . .
+  haiku-5-5-4  . . . . . . . .
+  opus-5-6-1   . . . . . . . .
+  opus-5-6-2   . . . . . . . .
+  opus-5-6-3   . . . . . . . .
+  opus-5-6-4   . . . . . . . .
+what each one writes
+  haiku-5-5-1  status [1, 2, 3] day [1, 2, 3, 4, 5, 6, 7] price 4550 discount 10 start 1110 joined 1772442900
+  haiku-5-5-2  status [1, 2, 3] day [1, 2, 3, 4, 5, 6, 7] price 4550 discount 10 start 1110 joined 1772442900
+  haiku-5-5-3  status [1, 2, 3] day [1, 2, 3, 4, 5, 6, 7] price 4550 discount 10 start 1110 joined 1772442900
+  haiku-5-5-4  status [1, 2, 3] day [1, 2, 3, 4, 5, 6, 7] price 4550 discount 10 start 1110 joined 1772442900
+  opus-5-6-1   status [1, 2, 3] day [1, 2, 3, 4, 5, 6, 7] price 4550 discount 10 start 1110 joined 1772442900
+  opus-5-6-2   status [1, 2, 3] day [1, 2, 3, 4, 5, 6, 7] price 4550 discount 10 start 1110 joined 1772442900
+  opus-5-6-3   status [1, 2, 3] day [1, 2, 3, 4, 5, 6, 7] price 4550 discount 10 start 1110 joined 1772442900
+  opus-5-6-4   status [1, 2, 3] day [1, 2, 3, 4, 5, 6, 7] price 4550 discount 10 start 1110 joined 1772442900
+
+== 6-closed-by-opus
+alone: 4 of 4 read back their own file
+pairs: 12, fits 12, error 0, silent 0
+  same model: 4, fits 4, error 0, silent 0
+  different models: 8, fits 8, error 0, silent 0
+fields wrong in silent pairs: none
+files with one member: 84, fits 84, error 0, silent 0
+rows write, columns read (. fits, E error, S silent)
+  haiku-5-5-1  . . . .
+  haiku-5-5-2  . . . .
+  opus-5-6-1   . . . .
+  opus-5-6-2   . . . .
+what each one writes
+  haiku-5-5-1  status [1, 2, 3] day [1, 2, 3, 4, 5, 6, 7] price 4550 discount 10 start 1110 joined 1772442900
+  haiku-5-5-2  status [1, 2, 3] day [1, 2, 3, 4, 5, 6, 7] price 4550 discount 10 start 1110 joined 1772442900
+  opus-5-6-1   status [1, 2, 3] day [1, 2, 3, 4, 5, 6, 7] price 4550 discount 10 start 1110 joined 1772442900
+  opus-5-6-2   status [1, 2, 3] day [1, 2, 3, 4, 5, 6, 7] price 4550 discount 10 start 1110 joined 1772442900
+
+== 7-closed-by-haiku
+alone: 4 of 4 read back their own file
+pairs: 12, fits 12, error 0, silent 0
+  same model: 4, fits 4, error 0, silent 0
+  different models: 8, fits 8, error 0, silent 0
+fields wrong in silent pairs: none
+files with one member: 84, fits 84, error 0, silent 0
+rows write, columns read (. fits, E error, S silent)
+  haiku-5-5-1  . . . .
+  haiku-5-5-2  . . . .
+  opus-5-6-1   . . . .
+  opus-5-6-2   . . . .
+what each one writes
+  haiku-5-5-1  status [0, 1, 2] day [1, 2, 3, 4, 5, 6, 7] price 45.5 discount 10 start 1110 joined 1772442900
+  haiku-5-5-2  status [0, 1, 2] day [1, 2, 3, 4, 5, 6, 7] price 45.5 discount 10 start 1110 joined 1772442900
+  opus-5-6-1   status [0, 1, 2] day [1, 2, 3, 4, 5, 6, 7] price 45.5 discount 10 start 1110 joined 1772442900
+  opus-5-6-2   status [0, 1, 2] day [1, 2, 3, 4, 5, 6, 7] price 45.5 discount 10 start 1110 joined 1772442900
+
+== 6-closed-by-opus with 7-closed-by-haiku
+files with one member: 224, fits 0, error 88, silent 136

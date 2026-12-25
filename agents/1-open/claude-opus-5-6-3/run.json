@@ -1,0 +1,8 @@
+{
+ "turns": 8,
+ "seconds": 78,
+ "usd": 0.3785984,
+ "models": [
+  "claude-opus-5-6"
+ ]
+}

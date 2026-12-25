@@ -1,0 +1,8 @@
+{
+ "turns": 16,
+ "seconds": 32,
+ "usd": 0.009855210000000001,
+ "models": [
+  "claude-haiku-5-5"
+ ]
+}
